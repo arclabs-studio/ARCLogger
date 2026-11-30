@@ -305,8 +305,8 @@ ARCLogger/
 │   │   └── Destinations/
 │   │       ├── ConsoleDestination.swift
 │   │       └── JSONLinesDestination.swift
-│   └── ARCLoggerDemo/
-│       └── main.swift                 # Interactive demo
+├── Examples/
+│   └── ARCLoggerDemoApp/              # Standalone demo app (not a package product)
 ├── Tests/
 │   └── ARCLoggerTests/
 │       ├── Core/
@@ -369,11 +369,12 @@ swift build
 
 ### Run the Demo
 
-ARCLogger includes an interactive demo that showcases all features:
+ARCLogger includes a demo app that showcases all features. It is a standalone Xcode project
+for developers working on the package, not a package product, so it never appears when you
+add ARCLogger to an app.
 
-```bash
-swift run ARCLoggerDemo
-```
+Open `Examples/ARCLoggerDemoApp/ARCLoggerDemoApp.xcodeproj` in Xcode, select a simulator and
+press Run (⌘R). See [Examples/README.md](Examples/README.md).
 
 The demo covers:
 - Basic logging at all levels
@@ -381,9 +382,11 @@ The demo covers:
 - Custom destination configuration
 - Log level filtering
 - Multiple destinations
+- The shared instance
+- A custom `LogDestination` that shows entries on screen
 - Practical authentication flow example
 
-**Sample output** (stdout mirror):
+**Sample output** of a `ConsoleDestination(mirrorsToStdout: true)`:
 
 ```
 [2025-12-18 10:30:00.123] ℹ️ [INFO] User authenticated {userId=USR-12345, email=<private>, token=<sensitive>}

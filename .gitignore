@@ -84,3 +84,6 @@ xcuserdata/
 .claude/agents/arc-swiftdata-migration.md
 .claude/agents/arc-testflight.md
 .claude/agents/arc-xcode-explorer.md
+
+# Demo app project is committed (generated from Examples/ARCLoggerDemoApp/project.yml)
+!Examples/**/*.xcodeproj/
