@@ -8,12 +8,10 @@ let package = Package(name: "ARCLogger",
                                   .macOS(.v14),
                                   .tvOS(.v17),
                                   .watchOS(.v10)],
+                      // Note: ARCLoggerDemoApp is intentionally NOT exposed as a product.
+                      // It's a separate Xcode project in Examples/ARCLoggerDemoApp/
                       products: [.library(name: "ARCLogger",
-                                          targets: ["ARCLogger"]),
-                                 .executable(name: "ARCLoggerDemo",
-                                             targets: ["ARCLoggerDemo"])],
+                                          targets: ["ARCLogger"])],
                       targets: [.target(name: "ARCLogger"),
-                                .executableTarget(name: "ARCLoggerDemo",
-                                                  dependencies: ["ARCLogger"]),
                                 .testTarget(name: "ARCLoggerTests",
                                             dependencies: ["ARCLogger"])])

@@ -3,7 +3,7 @@
 ![Swift](https://img.shields.io/badge/Swift-6.0-orange.svg)
 ![Platforms](https://img.shields.io/badge/Platforms-iOS%2017%2B%20%7C%20macOS%2014%2B%20%7C%20watchOS%2010%2B%20%7C%20tvOS%2017%2B-blue.svg)
 ![License](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-orange.svg)
-![Version](https://img.shields.io/badge/Version-1.0.0-blue.svg)
+![Version](https://img.shields.io/badge/Version-1.0.1-blue.svg)
 
 **A privacy-conscious, structured logging framework for Swift applications.**
 
@@ -46,7 +46,7 @@ ARCLogger is part of the ARC Labs infrastructure packages and serves as a founda
 ```swift
 // Package.swift
 dependencies: [
-    .package(url: "https://github.com/arclabs-studio/ARCLogger", from: "1.0.0")
+    .package(url: "https://github.com/arclabs-studio/ARCLogger", from: "1.0.1")
 ]
 ```
 
@@ -63,7 +63,7 @@ Then add `ARCLogger` to your target dependencies:
 
 1. **File → Add Package Dependencies**
 2. Enter: `https://github.com/arclabs-studio/ARCLogger`
-3. Select version: `1.0.0` or later
+3. Select version: `1.0.1` or later
 4. Add to your target
 
 ---
@@ -305,8 +305,8 @@ ARCLogger/
 │   │   └── Destinations/
 │   │       ├── ConsoleDestination.swift
 │   │       └── JSONLinesDestination.swift
-│   └── ARCLoggerDemo/
-│       └── main.swift                 # Interactive demo
+├── Examples/
+│   └── ARCLoggerDemoApp/              # Standalone demo app (not a package product)
 ├── Tests/
 │   └── ARCLoggerTests/
 │       ├── Core/
@@ -369,11 +369,12 @@ swift build
 
 ### Run the Demo
 
-ARCLogger includes an interactive demo that showcases all features:
+ARCLogger includes a demo app that showcases all features. It is a standalone Xcode project
+for developers working on the package, not a package product, so it never appears when you
+add ARCLogger to an app.
 
-```bash
-swift run ARCLoggerDemo
-```
+Open `Examples/ARCLoggerDemoApp/ARCLoggerDemoApp.xcodeproj` in Xcode, select a simulator and
+press Run (⌘R). See [Examples/README.md](Examples/README.md).
 
 The demo covers:
 - Basic logging at all levels
@@ -381,9 +382,11 @@ The demo covers:
 - Custom destination configuration
 - Log level filtering
 - Multiple destinations
+- The shared instance
+- A custom `LogDestination` that shows entries on screen
 - Practical authentication flow example
 
-**Sample output** (stdout mirror):
+**Sample output** of a `ConsoleDestination(mirrorsToStdout: true)`:
 
 ```
 [2025-12-18 10:30:00.123] ℹ️ [INFO] User authenticated {userId=USR-12345, email=<private>, token=<sensitive>}

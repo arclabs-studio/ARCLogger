@@ -96,6 +96,9 @@ Sources/ARCLogger/
 └── Destinations/
     └── ConsoleDestination.swift # Console output implementation
 
+Examples/
+└── ARCLoggerDemoApp/            # Standalone Xcode project (XcodeGen: project.yml), NOT a package product
+
 Tests/ARCLoggerTests/
 ├── Core/
 │   └── ARCLoggerTests.swift
