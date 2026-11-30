@@ -5,6 +5,21 @@ All notable changes to ARCLogger will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.1] - 2026-11-30
+
+### Fixed
+
+- **`ARCLoggerDemo` is no longer exposed as a package product.** Xcode listed the demo executable
+  next to the `ARCLogger` library when adding the package to an app. `Package.swift` now declares
+  the library only. Anything that depended on the `ARCLoggerDemo` product or ran
+  `swift run ARCLoggerDemo` must switch to the demo app below.
+
+### Changed
+
+- **The demo is now a standalone Xcode project**, `Examples/ARCLoggerDemoApp`, replacing the
+  `ARCLoggerDemo` command-line target. It covers the same scenarios and shows the output on screen
+  through a custom `LogDestination`.
+
 ## [1.0.0] - 2026-08-20
 
 First public release of **ARCLogger**.
