@@ -3,7 +3,7 @@
 ![Swift](https://img.shields.io/badge/Swift-6.0-orange.svg)
 ![Platforms](https://img.shields.io/badge/Platforms-iOS%2017%2B%20%7C%20macOS%2014%2B%20%7C%20watchOS%2010%2B%20%7C%20tvOS%2017%2B-blue.svg)
 ![License](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-orange.svg)
-![Version](https://img.shields.io/badge/Version-1.0.0-blue.svg)
+![Version](https://img.shields.io/badge/Version-1.0.1-blue.svg)
 
 **A privacy-conscious, structured logging framework for Swift applications.**
 
@@ -46,7 +46,7 @@ ARCLogger is part of the ARC Labs infrastructure packages and serves as a founda
 ```swift
 // Package.swift
 dependencies: [
-    .package(url: "https://github.com/arclabs-studio/ARCLogger", from: "1.0.0")
+    .package(url: "https://github.com/arclabs-studio/ARCLogger", from: "1.0.1")
 ]
 ```
 
@@ -63,7 +63,7 @@ Then add `ARCLogger` to your target dependencies:
 
 1. **File → Add Package Dependencies**
 2. Enter: `https://github.com/arclabs-studio/ARCLogger`
-3. Select version: `1.0.0` or later
+3. Select version: `1.0.1` or later
 4. Add to your target
 
 ---
